@@ -1,6 +1,5 @@
 import json
 import time
-import os
 
 from Pizza.pizza_product import PizzaProduct
 from Pizza.pizza_creator import PizzaCreator
